@@ -552,3 +552,9 @@ video.sample-media {
   opacity: 1;
   visibility: visible;
 }
+
+/* Wrap long BibTeX lines instead of scrolling sideways; copying keeps the original lines */
+#BibTeX pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
