@@ -502,3 +502,53 @@ video.sample-media {
 .prome-results-title {
   margin-top: 2rem;
 }
+
+/* Venue line above the authors */
+.publication-venue-line {
+  font-family: 'Google Sans', sans-serif;
+  font-weight: 600;
+  color: #555;
+  margin-bottom: 0.4rem;
+}
+
+/* Grayed-out link button that shows "Coming soon" on hover */
+.link-block .coming-soon {
+  margin-top: 5px;
+  margin-bottom: 5px;
+  position: relative;
+  background-color: #b5b5b5;
+  border-color: transparent;
+  color: #fff;
+  cursor: default;
+}
+
+.link-block .coming-soon:hover,
+.link-block .coming-soon:focus {
+  background-color: #a8a8a8;
+  color: #fff;
+  box-shadow: none;
+}
+
+.link-block .coming-soon::after {
+  content: attr(data-tooltip);
+  position: absolute;
+  bottom: calc(100% + 8px);
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 4px 10px;
+  border-radius: 4px;
+  background: #363636;
+  color: #fff;
+  font-size: 0.8rem;
+  white-space: nowrap;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity 0.15s ease;
+}
+
+.link-block .coming-soon:hover::after,
+.link-block .coming-soon:focus::after {
+  opacity: 1;
+  visibility: visible;
+}
